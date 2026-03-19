@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkarsh Mishra - Django Intern Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        nav ul { display: flex; list-style: none; }
+        nav li { margin-left: 2rem; }
+        nav a { color: white; text-decoration: none; transition: opacity 0.3s; }
+        nav a:hover { opacity: 0.8; }
+        
+        /* Hero */
+        .hero { background: #f4f4f4; padding: 150px 0 100px; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+        .btn { background: #667eea; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; transition: background 0.3s; }
+        .btn:hover { background: #5a67d8; }
+        
+        /* Section */
+        section { padding: 80px 0; }
+        h2 { text-align: center; margin-bottom: 3rem; font-size: 2.5rem; }
+        
+        /* Projects Grid */
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .project-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .project-card:hover { transform: translateY(-10px); }
+        .project-card img { width: 100%; height: 200px; object-fit: cover; }
+        .project-info { padding: 1.5rem; }
+        .project-info h3 { margin-bottom: 0.5rem; }
+        .tech { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+        .tech span { background: #667eea; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem; }
+        
+        /* Skills */
+        .skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+        .skill { background: #f7fafc; padding: 1rem 2rem; border-radius: 50px; border: 2px solid #e2e8f0; transition: all 0.3s; }
+        .skill:hover { background: #667eea; color: white; border-color: #667eea; }
+        
+        /* Contact */
+        .contact { background: #333; color: white; text-align: center; }
+        .contact a { color: #667eea; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h2>Utkarsh Mishra</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Django Intern & Full-Stack Developer</h1>
+            <p>Bhopal, Madhya Pradesh | Building scalable web apps with Django, HTML, CSS & JS</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200?text=Django+Todo+App" alt="Django Todo">
+                    <div class="project-info">
+                        <h3>Django Todo App</h3>
+                        <p>Full-stack task manager with CRUD, auth, and Docker deployment.</p>
+                        <div class="tech">
+                            <span>Django</span><span>REST API</span><span>PostgreSQL</span><span>HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200?text=Hotel+Dashboard" alt="Hotel Dashboard">
+                    <div class="project-info">
+                        <h3>Hotel Management Dashboard</h3>
+                        <p>Admin panel with booking system using Django ORM and responsive CSS.</p>
+                        <div class="tech">
+                            <span>Django</span><span>Bootstrap</span><span>JS</span><span>CSS Grid</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200?text=Music+Site" alt="Music Site">
+                    <div class="project-info">
+                        <h3>Music Streaming Site</h3>
+                        <p>Responsive frontend with animations, integrated Django backend.</p>
+                        <div class="tech">
+                            <span>HTML/CSS/JS</span><span>Flexbox</span><span>Django Templates</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">Django</div>
+                <div class="skill">Python</div>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">REST API</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Git</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Email: utkarsh@example.com | LinkedIn: /in/utkarshmishra2111 | GitHub: UtkarshMishra12</p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(102, 126, 234, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+                header.style.backdropFilter = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
